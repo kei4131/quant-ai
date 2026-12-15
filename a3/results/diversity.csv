@@ -1,0 +1,113 @@
+name,formula,first_equal_filter,diverse
+T128_4132_factor,max recovery lagfactor,T128_4132_factor,False
+T128_4132_strategy,logabs m24,T128_4132_strategy,False
+T128_4133_factor,max recovery lagfactor,T128_4132_factor,False
+T128_4133_strategy,abs diff12,T128_4133_strategy,False
+T128_4134_factor,tanh recovery,T128_4134_factor,False
+T128_4134_strategy,square impulse,T128_4134_strategy,False
+T128_4135_factor,square recovery,T128_4134_factor,False
+T128_4135_strategy,logabs logabs diff12,T128_4133_strategy,False
+T128_4136_factor,square recovery,T128_4134_factor,False
+T128_4136_strategy,square sub span abs tanh corr,T128_4136_strategy,True
+T128_4137_factor,if lag12 lag36 add lag36 lag36,T128_4137_factor,False
+T128_4137_strategy,logabs max max square diff12 duration m24,T128_4137_strategy,True
+T128_4138_factor,max lagfactor recovery,T128_4132_factor,False
+T128_4138_strategy,abs range6,T128_4138_strategy,False
+T128_4139_factor,max lag24 recovery,T128_4132_factor,False
+T128_4139_strategy,logabs diff12,T128_4133_strategy,True
+T32_4132_factor,ratio lag36 width,T32_4132_factor,True
+T32_4132_strategy,square range6,T32_4132_strategy,True
+T32_4133_factor,max recovery pos,T32_4133_factor,False
+T32_4133_strategy,if accel diff12 lag36,T32_4133_strategy,True
+T32_4134_factor,max recovery max pos recovery,T32_4133_factor,False
+T32_4134_strategy,if lagfactor rankpos accel,T32_4134_strategy,False
+T32_4135_factor,max pos max m6 risk,T32_4135_factor,True
+T32_4135_strategy,logabs square pos,T32_4135_strategy,True
+T32_4136_factor,tanh max recovery lag24,T32_4136_factor,False
+T32_4136_strategy,tanh lag24,T32_4136_strategy,True
+T32_4137_factor,logabs recovery,T128_4134_factor,False
+T32_4137_strategy,gt lag72 accel,T32_4137_strategy,True
+T32_4138_factor,max recovery gap,T32_4138_factor,False
+T32_4138_strategy,if abs neg depth signedroot neg width duration,T32_4138_strategy,True
+T32_4139_factor,max recovery lagfactor,T128_4132_factor,False
+T32_4139_strategy,max impulse tanh range6,T32_4139_strategy,True
+T64_4132_factor,max lagfactor recovery,T128_4132_factor,False
+T64_4132_strategy,signedroot range6,T128_4138_strategy,False
+T64_4133_factor,max recovery lagfactor,T128_4132_factor,False
+T64_4133_strategy,abs pos,T32_4135_strategy,False
+T64_4134_factor,max pos recovery,T32_4133_factor,False
+T64_4134_strategy,if body recovery vol,T64_4134_strategy,True
+T64_4135_factor,add abs lag24 m6,T64_4135_factor,True
+T64_4135_strategy,min vol lag36,T64_4135_strategy,True
+T64_4136_factor,max add m6 lag24 max recovery wick,T64_4136_factor,True
+T64_4136_strategy,square impulse,T128_4134_strategy,True
+T64_4137_factor,max recovery lagfactor,T128_4132_factor,False
+T64_4137_strategy,ratio lag36 lagfactor,T64_4137_strategy,True
+T64_4138_factor,ratio square signedroot recovery signedroot depth,T64_4138_factor,True
+T64_4138_strategy,tanh accel,T64_4138_strategy,True
+T64_4139_factor,gt m6 if lag12 square lagfactor lag36,T64_4139_factor,True
+T64_4139_strategy,sub accel logabs lag36,T64_4139_strategy,True
+evolve_4132_factor,logabs add logabs square accel impulse,evolve_4132_factor,True
+evolve_4132_strategy,tanh add abs square accel gap,evolve_4132_strategy,True
+evolve_4133_factor,if duration add impulse rankpos depth,evolve_4133_factor,True
+evolve_4133_strategy,if lag72 span risk,evolve_4133_strategy,True
+evolve_4134_factor,sub risk sub max lag12 vol risk,evolve_4134_factor,True
+evolve_4134_strategy,abs span,evolve_4134_strategy,True
+evolve_4135_factor,ratio square recovery depth,evolve_4135_factor,False
+evolve_4135_strategy,add range6 lag12,evolve_4135_strategy,False
+evolve_4136_factor,min m6 body,evolve_4136_factor,True
+evolve_4136_strategy,square add m6 diff12,evolve_4136_strategy,False
+evolve_4137_factor,add m6 abs if body lag36 mul corr span,evolve_4137_factor,True
+evolve_4137_strategy,min lag36 lag24,evolve_4137_strategy,True
+evolve_4138_factor,max recovery lagfactor,T128_4132_factor,False
+evolve_4138_strategy,abs diff12,T128_4133_strategy,False
+evolve_4139_factor,max recovery pos,T32_4133_factor,False
+evolve_4139_strategy,tanh mul abs pos abs signedroot signedroot span,evolve_4139_strategy,False
+gru_4132_factor,max lagfactor recovery,T128_4132_factor,False
+gru_4132_strategy,signedroot ratio neg depth diff12,gru_4132_strategy,True
+gru_4133_factor,max lagfactor recovery,T128_4132_factor,False
+gru_4133_strategy,ratio depth duration,gru_4133_strategy,True
+gru_4134_factor,max recovery pos,T32_4133_factor,False
+gru_4134_strategy,max impulse logabs accel,gru_4134_strategy,False
+gru_4135_factor,max m24 m6,gru_4135_factor,False
+gru_4135_strategy,logabs diff12,T128_4133_strategy,False
+gru_4136_factor,max gap recovery,T32_4138_factor,False
+gru_4136_strategy,if rvol min m6 accel ratio lag12 add body duration,gru_4136_strategy,True
+gru_4137_factor,max m24 recovery,gru_4137_factor,False
+gru_4137_strategy,signedroot square square vol,gru_4137_strategy,False
+gru_4138_factor,max lag24 recovery,T128_4132_factor,False
+gru_4138_strategy,abs m24,gru_4138_strategy,True
+gru_4139_factor,max lag24 recovery,T128_4132_factor,False
+gru_4139_strategy,logabs rvol,gru_4139_strategy,False
+pg_4132_factor,max recovery lagfactor,T128_4132_factor,False
+pg_4132_strategy,abs range6,T128_4138_strategy,True
+pg_4133_factor,if span risk lag36,pg_4133_factor,True
+pg_4133_strategy,max add corr span logabs accel,pg_4133_strategy,True
+pg_4134_factor,max recovery min range6 lag24,pg_4134_factor,False
+pg_4134_strategy,logabs diff12,T128_4133_strategy,False
+pg_4135_factor,ratio lag36 width,T32_4132_factor,False
+pg_4135_strategy,tanh accel,T64_4138_strategy,True
+pg_4136_factor,max add risk m24 rvol,pg_4136_factor,False
+pg_4136_strategy,square gap,pg_4136_strategy,True
+pg_4137_factor,max lag24 recovery,T128_4132_factor,False
+pg_4137_strategy,logabs logabs accel,pg_4137_strategy,True
+pg_4138_factor,gt impulse tanh recovery,pg_4138_factor,True
+pg_4138_strategy,max abs lag72 m24,pg_4138_strategy,True
+pg_4139_factor,max recovery m24,gru_4137_factor,False
+pg_4139_strategy,logabs max min lagfactor lag12 range6,T128_4138_strategy,False
+random_4132_factor,square recovery,T128_4134_factor,False
+random_4132_strategy,mul wick m6,random_4132_strategy,False
+random_4133_factor,gt diff12 recovery,random_4133_factor,True
+random_4133_strategy,max body gap,random_4133_strategy,True
+random_4134_factor,mul duration neg corr,random_4134_factor,True
+random_4134_strategy,ratio lagfactor rvol,random_4134_strategy,False
+random_4135_factor,min duration max if abs lag12 gap rankpos mul max range6 range6 m24,random_4135_factor,True
+random_4135_strategy,add diff12 abs vol,random_4135_strategy,True
+random_4136_factor,add neg square span risk,random_4136_factor,True
+random_4136_strategy,max diff12 vol,random_4136_strategy,True
+random_4137_factor,gt mul impulse vol rankpos,random_4137_factor,True
+random_4137_strategy,square impulse,T128_4134_strategy,False
+random_4138_factor,min lag72 rvol,random_4138_factor,True
+random_4138_strategy,mul corr logabs abs tanh body,random_4138_strategy,True
+random_4139_factor,abs recovery,T128_4134_factor,False
+random_4139_strategy,tanh abs max body sub rankpos pos,random_4139_strategy,True
