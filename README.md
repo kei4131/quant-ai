@@ -1,3 +1,5 @@
+[进入 EXT-03-A1 研究、代码与结果](a1/README.md) · 下文保留 A0 版本说明。
+
 # quant-ai · EXT-03-A0
 
 CPU 公式搜索与相似经验检索。每币 189 条表达式、两个方向，完整训练评分见 [search.csv](results/search.csv)。三个 JSON 保存入选 ID 和策略梯度轨迹。所有收益均为探索。
